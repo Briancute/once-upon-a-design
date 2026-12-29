@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#71bbf7"><title>Once Upon a Design — Ellie Parker</title>
+<link rel="icon" href="./wings.svg">
+<style>#loader{position:fixed;inset:0;z-index:20;background:#fff;color:#03193c}</style>
+</head>
+<body>
+<main id="stage" aria-label="Once Upon a Design, an interactive pop-up portfolio">
+<div id="still" hidden></div><canvas id="book" aria-label="A book of five pop-up scenes. Scroll, swipe, or use the arrow keys."></canvas>
+<header>
+<button id="logo" data-go="0" aria-label="Ellie Parker, back to the cover"><!--LOGO--></button>
+<nav aria-label="Chapters"><i id="thumb"></i><button data-go="1">Story</button><button data-go="4">Work</button><button data-go="3">About</button></nav>
+<div id="right"><button id="sound" class="glass" aria-pressed="false"><i><b></b><b></b><b></b><b></b><b></b></i><span>Sound off</span></button><button data-go="5" id="talk" class="duo"><span>Let’s talk</span><span class="dot">→</span></button></div>
+</header>
+<div id="head" aria-live="polite"><div id="chapter"></div><h1></h1><p></p></div>
+<div id="tabs"></div><div id="hot"></div>
+<footer></footer>
+</main>
+<div id="loader" role="progressbar" aria-label="Opening the book" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><canvas aria-hidden="true"></canvas><p class="tale">Once upon a time...</p><p class="percent"><b>0</b><i>%</i></p><i class="bar"></i></div>
+<dialog id="folio" class="popup" aria-label="Project">
+<div class="deck">
+<div class="bar"><div class="pager glass"><button class="dot" aria-label="Previous print">←</button><span class="count"><b>01</b> / <i>02</i></span><button class="dot" aria-label="Next print">→</button></div><button class="dot close" aria-label="Close">✕</button></div>
+<div class="card under" aria-hidden="true"></div>
+<article class="card top">
+<figure><img alt=""></figure>
+<p class="note"></p>
+<div class="copy"><small></small><h2></h2><p></p></div>
+</article>
+</div>
+</dialog>
+<dialog id="letter" class="popup" aria-label="Write to Ellie">
+<div class="deck">
+<div class="bar"><span></span><button class="dot close" aria-label="Close">✕</button></div>
+<div class="card under" aria-hidden="true"></div>
+<form class="card top">
+<small>Dear Ellie,</small><h2>Let’s create <em>together.</em></h2>
+<label>Your name<input required name="name" autocomplete="name" maxlength="90"></label>
+<label>Your email<input required type="email" name="email" autocomplete="email"></label>
+<label>Tell me about your idea<textarea required name="idea" rows="4" maxlength="1600"></textarea></label>
+<div class="send"><button type="submit" class="ink">Send a letter →</button><button type="button" id="copy" class="line">Copy email</button></div>
+<p id="mailnote" role="status"></p>
+</form>
+</div>
+</dialog>
+<script type="module" src="./src/main.js"></script>
+</body></html>
